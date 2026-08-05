@@ -85,6 +85,10 @@ class Capall_Ldaper
     public static function authenticate(&$params)
     {
         try {
+            // Check dependencies...
+            if (!extension_loaded('ldap')) {
+                throw new Capall_Ldaper_UnavailableDependencyException('PHP LDAP extension');
+            }
             // Import PEAR library gracefully...
             if (!@include_once 'Net/LDAP2.php') {
             	throw new Capall_Ldaper_UnavailableDependencyException('PEAR::Net_LDAP2');

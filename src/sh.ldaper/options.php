@@ -60,6 +60,16 @@ if (
 }
 
 // Dependencies check...
+if (!extension_loaded('ldap')) {
+    $message = new CAdminMessage(
+        array(
+            'MESSAGE' => GetMessage('LDAPER_LDAP_NOT_INSTALLED'),
+            'HTML'    => true,
+        )
+    );
+    echo $message->Show();
+}
+
 if (!@include_once 'Net/LDAP2.php') {
     $message = new CAdminMessage(
         array(

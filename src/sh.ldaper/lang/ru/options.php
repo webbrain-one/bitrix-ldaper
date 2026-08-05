@@ -23,4 +23,5 @@ $MESS['LDAPER_OPTIONS_BIND_PW']                  = 'Пароль для дост
 $MESS['LDAPER_OPTIONS_MAIL_ATTRIBUTE_INDEX']     = 'Индекс значения в атрибуте адреса эл. почты (для множественных значений в атрибуте, нумерация с 0)';
 $MESS['LDAPER_OPTIONS_DEFAULT_GROUPS_ATTRIBUTE'] = 'Группы по умолчанию';
 
+$MESS['LDAPER_LDAP_NOT_INSTALLED'] = 'Для работы модуля требуется расширение PHP LDAP.';
 $MESS['LDAPER_NET_LDAP2_NOT_INSTALLED'] = 'Для работы модуля требуется установленная библиотека <a href="http://pear.php.net/package/Net_LDAP2/">PEAR::Net_LDAP2</a>.';

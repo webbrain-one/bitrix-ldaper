@@ -23,4 +23,5 @@ $MESS['LDAPER_OPTIONS_BIND_PW']                  = 'Password';
 $MESS['LDAPER_OPTIONS_MAIL_ATTRIBUTE_INDEX']     = 'Value index in mail address attribute (for multiple values in attribute, numbering from 0)';
 $MESS['LDAPER_OPTIONS_DEFAULT_GROUPS_ATTRIBUTE'] = 'Default groups';
 
+$MESS['LDAPER_LDAP_NOT_INSTALLED'] = 'PHP LDAP extension needed.';
 $MESS['LDAPER_NET_LDAP2_NOT_INSTALLED'] = '<a href="http://pear.php.net/package/Net_LDAP2/">PEAR::Net_LDAP2</a> needed.';
